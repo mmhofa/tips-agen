@@ -1414,5 +1414,17 @@
     "body_fa": "پیش از سپردن کارهای حساس به ایجنت، مجموعه ارزیابی، بررسی اتکا به منابع و دروازه‌های انتشار بسازید تا خروجی‌های غیرقابل‌پیش‌بینی پیش از رسیدن به محیط عملیاتی گرفته شوند.",
     "difficulty": "advanced",
     "source_url": "https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/"
+  },
+  {
+    "id": "9a15d969-c116-4276-949b-58dc714dcce5",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T10:45:33.777013+00:00",
+    "telegram_message_id": 143,
+    "title_en": "Give every AI agent a named owner",
+    "body_en": "Before an agent goes live, assign it a specific human owner. Agents without a named owner become security blind spots, because nobody is accountable for their permissions, behavior, or shutdown. Make ownership part of your agentic AI governance from day one.",
+    "title_fa": "برای هر ایجنت هوش مصنوعی یک مالک مشخص تعیین کنید",
+    "body_fa": "قبل از اینکه یک ایجنت وارد محیط عملیاتی شود، یک فرد مشخص را به‌عنوان مالک آن تعیین کنید. ایجنت‌هایی که مالک ندارند به نقطه کور امنیتی تبدیل می‌شوند، چون هیچ‌کس پاسخگوی دسترسی‌ها، رفتار و خاموش‌کردن آن‌ها نیست. مالکیت را از همان روز اول بخشی از نظام حاکمیت ایجنت‌هایتان کنید.",
+    "difficulty": "beginner",
+    "source_url": "https://www.darkreading.com/identity-access-management-security/who-owns-your-ai-agents-"
   }
 ]
