@@ -1426,5 +1426,17 @@
     "body_fa": "قبل از اینکه یک ایجنت وارد محیط عملیاتی شود، یک فرد مشخص را به‌عنوان مالک آن تعیین کنید. ایجنت‌هایی که مالک ندارند به نقطه کور امنیتی تبدیل می‌شوند، چون هیچ‌کس پاسخگوی دسترسی‌ها، رفتار و خاموش‌کردن آن‌ها نیست. مالکیت را از همان روز اول بخشی از نظام حاکمیت ایجنت‌هایتان کنید.",
     "difficulty": "beginner",
     "source_url": "https://www.darkreading.com/identity-access-management-security/who-owns-your-ai-agents-"
+  },
+  {
+    "id": "4904c7fd-f231-4ec2-b1f7-1af223b6a042",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T20:15:39.408140+00:00",
+    "telegram_message_id": 144,
+    "title_en": "Treat governance, not capability, as the bottleneck",
+    "body_en": "Several 2026 surveys reached the same conclusion: scaling agents is less a technology problem than a question of accountability, governance, and healthy human–agent working relationships. Before adding another agent, define who owns its decisions and how its behavior gets reviewed.",
+    "title_fa": "گلوگاه اصلی، حکمرانی است نه توانمندی مدل",
+    "body_fa": "چند نظرسنجی در سال ۲۰۲۶ به یک نتیجهٔ مشترک رسیدند: گسترش عامل‌ها بیش از آنکه مسئلهٔ فناوری باشد، مسئلهٔ پاسخ‌گویی، حکمرانی و رابطهٔ سالم میان انسان و عامل است. پیش از افزودن عامل بعدی، مشخص کنید تصمیم‌هایش متعلق به چه کسی است و رفتارش چگونه بازبینی می‌شود.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.zdnet.com/article/3-surveys-uncomfortable-adopting-agentic-ai/"
   }
 ]
