@@ -1438,5 +1438,17 @@
     "body_fa": "چند نظرسنجی در سال ۲۰۲۶ به یک نتیجهٔ مشترک رسیدند: گسترش عامل‌ها بیش از آنکه مسئلهٔ فناوری باشد، مسئلهٔ پاسخ‌گویی، حکمرانی و رابطهٔ سالم میان انسان و عامل است. پیش از افزودن عامل بعدی، مشخص کنید تصمیم‌هایش متعلق به چه کسی است و رفتارش چگونه بازبینی می‌شود.",
     "difficulty": "intermediate",
     "source_url": "https://www.zdnet.com/article/3-surveys-uncomfortable-adopting-agentic-ai/"
+  },
+  {
+    "id": "a6bafeca-a747-4a6c-9034-537976026095",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T01:55:21.821986+00:00",
+    "telegram_message_id": 145,
+    "title_en": "Autonomy is not authority",
+    "body_en": "Separate what an agent is capable of doing from what it is allowed to do. Define explicitly which actions run without a human and which require approval, and expand access only through a deliberate boundary-setting decision rather than because the model can technically do more.",
+    "title_fa": "خودمختاری به معنای اختیار نیست",
+    "body_fa": "توانایی یک عامل را با اجازه‌ای که به آن داده‌اید اشتباه نگیرید. روشن مشخص کنید کدام کارها بدون دخالت انسان انجام می‌شوند و کدام‌ها به تأیید نیاز دارند؛ گسترش دسترسی باید نتیجه یک تصمیم آگاهانه درباره مرزها باشد، نه صرفاً چون مدل از پس آن کار برمی‌آید.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/18/autonomy-is-not-authority-setting-boundaries-for-ai-agents/"
   }
 ]
