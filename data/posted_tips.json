@@ -1450,5 +1450,17 @@
     "body_fa": "توانایی یک عامل را با اجازه‌ای که به آن داده‌اید اشتباه نگیرید. روشن مشخص کنید کدام کارها بدون دخالت انسان انجام می‌شوند و کدام‌ها به تأیید نیاز دارند؛ گسترش دسترسی باید نتیجه یک تصمیم آگاهانه درباره مرزها باشد، نه صرفاً چون مدل از پس آن کار برمی‌آید.",
     "difficulty": "intermediate",
     "source_url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/18/autonomy-is-not-authority-setting-boundaries-for-ai-agents/"
+  },
+  {
+    "id": "5431b6fd-94d0-44bb-8d79-ad391009b0ec",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T10:49:07.713972+00:00",
+    "telegram_message_id": 146,
+    "title_en": "Watch for tool misuse, not just bad prompts",
+    "body_en": "In Pluto Security's monitoring of AI agents, misuse of legitimate tools accounted for 55% of the risky findings it flagged. The lesson: an agent can do damage using tools you intentionally gave it. Apply least-privilege access per tool, log every tool call, and review which tools an agent really needs before deployment.",
+    "title_fa": "خطر اصلی، سوءاستفاده از ابزارهاست نه پرامپت‌های بد",
+    "body_fa": "در پایش ایجنت‌های هوش مصنوعی توسط Pluto Security، ۵۵ درصد از موارد پرخطری که علامت‌گذاری شد به سوءاستفاده از ابزارهای کاملاً مجاز مربوط بود. یعنی یک ایجنت می‌تواند با همان ابزارهایی که خودتان در اختیارش گذاشته‌اید آسیب بزند. پس به هر ابزار کمترین دسترسی لازم را بدهید، تمام فراخوانی‌های ابزار را ثبت کنید و پیش از استقرار بررسی کنید ایجنت واقعاً به کدام ابزارها نیاز دارد.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.unite.ai/pluto-security-ai-agent-tool-misuse-report/"
   }
 ]
