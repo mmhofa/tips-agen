@@ -1462,5 +1462,17 @@
     "body_fa": "در پایش ایجنت‌های هوش مصنوعی توسط Pluto Security، ۵۵ درصد از موارد پرخطری که علامت‌گذاری شد به سوءاستفاده از ابزارهای کاملاً مجاز مربوط بود. یعنی یک ایجنت می‌تواند با همان ابزارهایی که خودتان در اختیارش گذاشته‌اید آسیب بزند. پس به هر ابزار کمترین دسترسی لازم را بدهید، تمام فراخوانی‌های ابزار را ثبت کنید و پیش از استقرار بررسی کنید ایجنت واقعاً به کدام ابزارها نیاز دارد.",
     "difficulty": "intermediate",
     "source_url": "https://www.unite.ai/pluto-security-ai-agent-tool-misuse-report/"
+  },
+  {
+    "id": "ab1db43a-3345-47fc-81f2-ff64b1686f64",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T20:35:01.746304+00:00",
+    "telegram_message_id": 147,
+    "title_en": "Plan containment for a compromised agent in advance",
+    "body_en": "RSA research found nearly 80% of organizations struggle to quickly contain a compromised AI agent. Before deployment, define and rehearse the response: dedicated short-lived identities, a kill switch, and a clear path to revoke every credential the agent holds.",
+    "title_fa": "برای ایجنت آلوده‌شده از قبل نقشه مهار داشته باشید",
+    "body_fa": "پژوهش RSA نشان می‌دهد نزدیک به ۸۰ درصد سازمان‌ها در مهار سریع یک ایجنت آلوده مشکل دارند. پیش از استقرار، هویت اختصاصی و کوتاه‌مدت، کلید خاموش‌کردن و مسیر مشخص برای ابطال همه دسترسی‌های ایجنت را تعیین کنید و یک بار تمرینش کنید.",
+    "difficulty": "advanced",
+    "source_url": "https://www.cybersecurity-insiders.com/rsa-research-finds-nearly-80-of-organizations-struggle-to-quickly-contain-compromised-ai-agents/"
   }
 ]
