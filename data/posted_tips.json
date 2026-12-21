@@ -1498,5 +1498,17 @@
     "body_fa": "پروتکل باز Agent Host Protocol که گیت‌هاب معرفی کرده اجازه می‌دهد یک نشست ایجنت از ویرایشگر به اپ موبایل و دستگاه‌های دیگر ادامه پیدا کند، به‌جای اینکه با عوض کردن ابزار از دست برود. اگر در حال ساخت یا انتخاب ابزارهای ایجنت هستید، بررسی کنید که از این پروتکل پشتیبانی کند تا یک کار طولانی بتواند همراه توسعه‌دهنده جابه‌جا شود و به یک دستگاه خاص گره نخورد.",
     "difficulty": "beginner",
     "source_url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/"
+  },
+  {
+    "id": "9873adb6-008d-4bcf-acc2-b79d295785c1",
+    "date": "2026-12-21",
+    "posted_at": "2026-12-21T23:34:35.171166+00:00",
+    "telegram_message_id": 150,
+    "title_en": "Scope agentic pilots narrowly and measure them",
+    "body_en": "With Gartner predicting that 40% of agentic AI projects will be canceled by 2027, avoid broad, vague pilots. Choose a narrow use case with a clear metric, and separate what is genuinely working from what is overhyped before scaling up.",
+    "title_fa": "پایلوت‌های عامل‌محور را محدود و قابل‌اندازه‌گیری تعریف کنید",
+    "body_fa": "با توجه به پیش‌بینی گارتنر که ۴۰ درصد پروژه‌های هوش مصنوعی عامل‌محور تا ۲۰۲۷ لغو می‌شوند، از پایلوت‌های گسترده و مبهم پرهیز کنید. یک کاربرد محدود با معیار موفقیت روشن انتخاب کنید و پیش از بزرگ‌کردن مقیاس، آنچه واقعاً جواب می‌دهد را از هیاهوی تبلیغاتی جدا کنید.",
+    "difficulty": "beginner",
+    "source_url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped"
   }
 ]
