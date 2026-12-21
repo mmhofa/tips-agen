@@ -1486,5 +1486,17 @@
     "body_fa": "وقتی یک پروژه ایجنتیک متوقف می‌شود، معمولاً مشکل از مدل نیست؛ از داده‌ای است که زیر آن قرار دارد. قبل از بزرگ‌تر کردن یک پایلوت، داده‌هایی را که ایجنت می‌خواند بررسی کنید: به‌روزبودن، مالکیت، قواعد دسترسی و کیفیت آن را بسنجید. داده تمیز و دارای حاکمیت مشخص است که یک دمو را به ایجنتی قابل‌اتکا در محیط عملیاتی تبدیل می‌کند.",
     "difficulty": "intermediate",
     "source_url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/agentic-ai-rarely-fails-at-the-model-it-fails-at-the-data-layer/"
+  },
+  {
+    "id": "60be177f-f3e0-4d2f-bfbf-390bd95dd0d5",
+    "date": "2026-12-21",
+    "posted_at": "2026-12-21T12:57:27.805057+00:00",
+    "telegram_message_id": 149,
+    "title_en": "Keep agent sessions portable with the Agent Host Protocol",
+    "body_en": "GitHub's open Agent Host Protocol (AHP) lets an AI agent session continue across editors, mobile apps, and other devices instead of dying when you switch tools. If you're building or choosing agent tooling, check whether it supports AHP so a long-running task can follow the developer rather than being tied to one machine.",
+    "title_fa": "نشست ایجنت را با پروتکل Agent Host Protocol قابل انتقال کنید",
+    "body_fa": "پروتکل باز Agent Host Protocol که گیت‌هاب معرفی کرده اجازه می‌دهد یک نشست ایجنت از ویرایشگر به اپ موبایل و دستگاه‌های دیگر ادامه پیدا کند، به‌جای اینکه با عوض کردن ابزار از دست برود. اگر در حال ساخت یا انتخاب ابزارهای ایجنت هستید، بررسی کنید که از این پروتکل پشتیبانی کند تا یک کار طولانی بتواند همراه توسعه‌دهنده جابه‌جا شود و به یک دستگاه خاص گره نخورد.",
+    "difficulty": "beginner",
+    "source_url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/"
   }
 ]
