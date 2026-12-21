@@ -1474,5 +1474,17 @@
     "body_fa": "پژوهش RSA نشان می‌دهد نزدیک به ۸۰ درصد سازمان‌ها در مهار سریع یک ایجنت آلوده مشکل دارند. پیش از استقرار، هویت اختصاصی و کوتاه‌مدت، کلید خاموش‌کردن و مسیر مشخص برای ابطال همه دسترسی‌های ایجنت را تعیین کنید و یک بار تمرینش کنید.",
     "difficulty": "advanced",
     "source_url": "https://www.cybersecurity-insiders.com/rsa-research-finds-nearly-80-of-organizations-struggle-to-quickly-contain-compromised-ai-agents/"
+  },
+  {
+    "id": "63c5ba1a-89ad-4875-9b31-a01597cde08d",
+    "date": "2026-12-21",
+    "posted_at": "2026-12-21T02:01:48.142898+00:00",
+    "telegram_message_id": 148,
+    "title_en": "Fix the data layer before you scale agents",
+    "body_en": "When an agentic project stalls, the model is rarely the culprit — the data underneath it usually is. Before expanding a pilot, audit the data your agent reads: check freshness, ownership, access rules and quality. Clean, well-governed data is what turns a demo into a dependable production agent.",
+    "title_fa": "پیش از گسترش ایجنت‌ها، لایه داده را درست کنید",
+    "body_fa": "وقتی یک پروژه ایجنتیک متوقف می‌شود، معمولاً مشکل از مدل نیست؛ از داده‌ای است که زیر آن قرار دارد. قبل از بزرگ‌تر کردن یک پایلوت، داده‌هایی را که ایجنت می‌خواند بررسی کنید: به‌روزبودن، مالکیت، قواعد دسترسی و کیفیت آن را بسنجید. داده تمیز و دارای حاکمیت مشخص است که یک دمو را به ایجنتی قابل‌اتکا در محیط عملیاتی تبدیل می‌کند.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/agentic-ai-rarely-fails-at-the-model-it-fails-at-the-data-layer/"
   }
 ]
