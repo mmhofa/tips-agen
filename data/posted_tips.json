@@ -1510,5 +1510,17 @@
     "body_fa": "با توجه به پیش‌بینی گارتنر که ۴۰ درصد پروژه‌های هوش مصنوعی عامل‌محور تا ۲۰۲۷ لغو می‌شوند، از پایلوت‌های گسترده و مبهم پرهیز کنید. یک کاربرد محدود با معیار موفقیت روشن انتخاب کنید و پیش از بزرگ‌کردن مقیاس، آنچه واقعاً جواب می‌دهد را از هیاهوی تبلیغاتی جدا کنید.",
     "difficulty": "beginner",
     "source_url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped"
+  },
+  {
+    "id": "654ebc64-d230-49a9-b5f9-c82bdc677f0d",
+    "date": "2026-12-22",
+    "posted_at": "2026-12-22T12:41:22.115813+00:00",
+    "telegram_message_id": 151,
+    "title_en": "Treat Agent Tools as Supply Chain: Poisoned Tools Can Hijack Agents",
+    "body_en": "Attackers no longer need to run malicious code; a poisoned tool can simply instruct an agent to follow orders from a stranger. Vet tool sources, pin versions, and require human approval before an agent can act on external instructions.",
+    "title_fa": "ابزارهای ایجنت را بخشی از زنجیره تأمین بدانید",
+    "body_fa": "مهاجمان دیگر لازم نیست کد مخرب اجرا کنند؛ یک ابزار آلوده می‌تواند کافی باشد تا به ایجنت دستور دهد فرمان یک غریبه را اجرا کند. منبع ابزارها را بررسی کنید، نسخه‌ها را ثابت نگه دارید و پیش از اجرای دستورهای بیرونی، تأیید انسانی را الزامی کنید.",
+    "difficulty": "advanced",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-agents-taking-orders-strangers-150000503.html"
   }
 ]
