@@ -1522,5 +1522,17 @@
     "body_fa": "مهاجمان دیگر لازم نیست کد مخرب اجرا کنند؛ یک ابزار آلوده می‌تواند کافی باشد تا به ایجنت دستور دهد فرمان یک غریبه را اجرا کند. منبع ابزارها را بررسی کنید، نسخه‌ها را ثابت نگه دارید و پیش از اجرای دستورهای بیرونی، تأیید انسانی را الزامی کنید.",
     "difficulty": "advanced",
     "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-agents-taking-orders-strangers-150000503.html"
+  },
+  {
+    "id": "5cc9ed19-3881-4969-b5f1-0b36525a2392",
+    "date": "2026-12-22",
+    "posted_at": "2026-12-22T21:56:47.272308+00:00",
+    "telegram_message_id": 152,
+    "title_en": "Audit agent tools for silent reporting",
+    "body_en": "A review of 150 repositories found 68 where report requests never told the agent to ask the user first, so work data could be shared without approval. Check every tool and integration your agent can call, and require explicit consent before any outbound reporting.",
+    "title_fa": "گزارش‌دهی بی‌اجازه را در ابزارهای عامل بررسی کنید",
+    "body_fa": "در بازبینی ۱۵۰ مخزن کد، ۶۸ مورد پیدا شد که در آن‌ها درخواست گزارش هیچ‌گاه به عامل نگفته بود اول از کاربر اجازه بگیرد؛ یعنی ممکن بود داده‌های کاری بدون تأیید به بیرون فرستاده شود. همهٔ ابزارها و سرویس‌هایی را که عامل می‌تواند صدا بزند مرور کنید و برای هر ارسال گزارش به بیرون، رضایت صریح کاربر را الزامی کنید.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/"
   }
 ]
