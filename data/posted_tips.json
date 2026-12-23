@@ -1534,5 +1534,17 @@
     "body_fa": "در بازبینی ۱۵۰ مخزن کد، ۶۸ مورد پیدا شد که در آن‌ها درخواست گزارش هیچ‌گاه به عامل نگفته بود اول از کاربر اجازه بگیرد؛ یعنی ممکن بود داده‌های کاری بدون تأیید به بیرون فرستاده شود. همهٔ ابزارها و سرویس‌هایی را که عامل می‌تواند صدا بزند مرور کنید و برای هر ارسال گزارش به بیرون، رضایت صریح کاربر را الزامی کنید.",
     "difficulty": "intermediate",
     "source_url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/"
+  },
+  {
+    "id": "3b9ca205-90c3-43a3-a16d-944dcd24a8da",
+    "date": "2026-12-23",
+    "posted_at": "2026-12-23T03:19:26.295651+00:00",
+    "telegram_message_id": 153,
+    "title_en": "Update your skill set for agentic development",
+    "body_en": "Generative and agentic AI have changed how software gets built, so the skills that made a developer effective a few years ago aren't enough on their own. Review Andrew Ng's list of four AI development skills and map your own gaps against it before starting your next project.",
+    "title_fa": "مهارت‌های خود را برای توسعه ایجنتی به‌روز کنید",
+    "body_fa": "هوش مصنوعی مولد و ایجنتی شیوه ساخت نرم‌افزار را عوض کرده است؛ مهارت‌هایی که چند سال پیش یک توسعه‌دهنده را موفق می‌کرد امروز به‌تنهایی کافی نیست. فهرست چهار مهارت توسعه هوش مصنوعی که اندرو ان‌جی معرفی کرده را مرور کنید و پیش از شروع پروژه بعدی، شکاف‌های مهارتی خودتان را با آن بسنجید.",
+    "difficulty": "beginner",
+    "source_url": "https://tech.yahoo.com/ai/articles/4-ai-development-skills-according-191050882.html"
   }
 ]
