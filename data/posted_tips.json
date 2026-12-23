@@ -1546,5 +1546,17 @@
     "body_fa": "هوش مصنوعی مولد و ایجنتی شیوه ساخت نرم‌افزار را عوض کرده است؛ مهارت‌هایی که چند سال پیش یک توسعه‌دهنده را موفق می‌کرد امروز به‌تنهایی کافی نیست. فهرست چهار مهارت توسعه هوش مصنوعی که اندرو ان‌جی معرفی کرده را مرور کنید و پیش از شروع پروژه بعدی، شکاف‌های مهارتی خودتان را با آن بسنجید.",
     "difficulty": "beginner",
     "source_url": "https://tech.yahoo.com/ai/articles/4-ai-development-skills-according-191050882.html"
+  },
+  {
+    "id": "654b5b03-f01e-469a-93af-1ee575e547cb",
+    "date": "2026-12-23",
+    "posted_at": "2026-12-23T12:17:37.880845+00:00",
+    "telegram_message_id": 154,
+    "title_en": "Treat agentic coding output as code you must verify",
+    "body_en": "Agentic coding tools raise developer productivity, but industry research also reports cases of problems. Keep code review, tests, and verification in the loop instead of trusting generated changes blindly.",
+    "title_fa": "خروجی ابزارهای کدنویسی عاملی را باید مثل کد خودتان بازبینی کنید",
+    "body_fa": "ابزارهای کدنویسی عاملی بهره‌وری برنامه‌نویس را بالا می‌برند، اما پژوهش‌های صنعتی هم مواردی از خطا و مشکل را گزارش کرده‌اند. بازبینی کد، تست و راستی‌آزمایی را از چرخه حذف نکنید و تغییرات تولیدشده را کورکورانه نپذیرید.",
+    "difficulty": "intermediate",
+    "source_url": "https://cacm.acm.org/news/addressing-the-challenges-of-agentic-ai-coding/"
   }
 ]
