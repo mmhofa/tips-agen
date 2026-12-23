@@ -1558,5 +1558,17 @@
     "body_fa": "ابزارهای کدنویسی عاملی بهره‌وری برنامه‌نویس را بالا می‌برند، اما پژوهش‌های صنعتی هم مواردی از خطا و مشکل را گزارش کرده‌اند. بازبینی کد، تست و راستی‌آزمایی را از چرخه حذف نکنید و تغییرات تولیدشده را کورکورانه نپذیرید.",
     "difficulty": "intermediate",
     "source_url": "https://cacm.acm.org/news/addressing-the-challenges-of-agentic-ai-coding/"
+  },
+  {
+    "id": "6ae9c101-abe0-4ec2-ac08-aea3d88ac4be",
+    "date": "2026-12-23",
+    "posted_at": "2026-12-23T21:56:05.118568+00:00",
+    "telegram_message_id": 155,
+    "title_en": "Test computer-use agents in a sandbox first",
+    "body_en": "Before letting an agent click through real desktops, browsers, or terminals, run it in an isolated environment. NVIDIA's open NOCA toolkit does exactly this, letting researchers vary conditions safely and observe agent behavior without risking production systems.",
+    "title_fa": "اول در محیط ایزوله آزمایش کنید",
+    "body_fa": "قبل از اینکه یک ایجنت را روی دسکتاپ، مرورگر یا ترمینال واقعی رها کنید، آن را در یک محیط ایزوله و جدا اجرا کنید. مجموعه‌ابزار متن‌باز NOCA از انویدیا همین کار را می‌کند: پژوهشگر می‌تواند شرایط را تغییر دهد و رفتار ایجنت را تماشا کند، بدون آنکه سیستم‌های عملیاتی به خطر بیفتند.",
+    "difficulty": "beginner",
+    "source_url": "https://news.lavx.hu/article/nvidia-noca-a-sandboxed-agent-toolkit-for-computer-use-research-2026-12-22"
   }
 ]
