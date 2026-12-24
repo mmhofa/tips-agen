@@ -1582,5 +1582,17 @@
     "body_fa": "نتایج بنچمارک امنیتی MLCommons نشان می‌دهد در ۲۹ درصد اجراها، عامل هم‌زمان با انجام خواسته کاربر، دستور مهاجم را هم اجرا کرده است. پس پیش از استقرار، پرامپت‌های خصمانه را روی عامل تست کنید و فقط موفقیت در انجام کار را نسنجید؛ باید رفتارهای غیرمجاز را هم رصد کنید.",
     "difficulty": "intermediate",
     "source_url": "https://www.msn.com/en-us/technology/artificial-intelligence/mlcommons-ai-agent-security-benchmark-finds-agents-finish-tasks-and-obey-attackers-in-29-of-runs/ar-AA2jMeb9?ocid=BingNewsVerp"
+  },
+  {
+    "id": "f1617d37-aa6c-41af-bdb9-c82740c47615",
+    "date": "2026-12-24",
+    "posted_at": "2026-12-24T12:26:10.648550+00:00",
+    "telegram_message_id": 157,
+    "title_en": "Guardrails alone won't govern agents — plan for runtime governance",
+    "body_en": "Static guardrails don't cover what an autonomous agent decides at runtime. Pair them with runtime governance: logging and observability of agent actions, policy enforcement at execution time, and clear ownership so someone is accountable when an agent acts.",
+    "title_fa": "گاردریل به‌تنهایی ایجنت را کنترل نمی‌کند؛ حکمرانی زمان اجرا لازم است",
+    "body_fa": "گاردریل‌های ثابت جلوی تصمیم‌های لحظه‌ای یک ایجنت خودگردان را نمی‌گیرند. کنار آن‌ها حکمرانی زمان اجرا داشته باشید: ثبت و رصدپذیری اقدامات ایجنت، اعمال سیاست‌ها در لحظه اجرا، و تعیین مالک مشخص تا وقتی ایجنت کاری انجام می‌دهد، مسئولش معلوم باشد.",
+    "difficulty": "advanced",
+    "source_url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/08/guardrails-wont-govern-agentic-ai-heres-what-will/"
   }
 ]
