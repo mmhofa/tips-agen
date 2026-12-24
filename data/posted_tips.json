@@ -1594,5 +1594,17 @@
     "body_fa": "گاردریل‌های ثابت جلوی تصمیم‌های لحظه‌ای یک ایجنت خودگردان را نمی‌گیرند. کنار آن‌ها حکمرانی زمان اجرا داشته باشید: ثبت و رصدپذیری اقدامات ایجنت، اعمال سیاست‌ها در لحظه اجرا، و تعیین مالک مشخص تا وقتی ایجنت کاری انجام می‌دهد، مسئولش معلوم باشد.",
     "difficulty": "advanced",
     "source_url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/08/guardrails-wont-govern-agentic-ai-heres-what-will/"
+  },
+  {
+    "id": "efbe12ac-0ef9-44fe-861a-c356519ad48d",
+    "date": "2026-12-24",
+    "posted_at": "2026-12-24T21:58:51.968570+00:00",
+    "telegram_message_id": 158,
+    "title_en": "A working demo is not a production system",
+    "body_en": "A great AI demo doesn't guarantee a system that works in the real world. Before scaling an agent, plan for the unglamorous parts — error handling, monitoring, fallbacks, and integration with existing workflows — because getting AI into production takes more than a better model.",
+    "title_fa": "دموی کارآمد با سیستم عملیاتی فرق دارد",
+    "body_fa": "یک دموی خوب از هوش مصنوعی تضمین نمی‌کند که همان سیستم در دنیای واقعی هم کار کند. پیش از گسترش یک عامل، برای بخش‌های کم‌جذابیت هم برنامه داشته باشید: مدیریت خطا، پایش، مسیرهای جایگزین و اتصال به گردش‌کارهای موجود. ورود هوش مصنوعی به محیط عملیاتی چیزی بیشتر از مدل بهتر می‌طلبد.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.cio.com/article/4261713/moving-ai-into-production-requires-more-than-better-models.html"
   }
 ]
