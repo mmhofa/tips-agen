@@ -1570,5 +1570,17 @@
     "body_fa": "قبل از اینکه یک ایجنت را روی دسکتاپ، مرورگر یا ترمینال واقعی رها کنید، آن را در یک محیط ایزوله و جدا اجرا کنید. مجموعه‌ابزار متن‌باز NOCA از انویدیا همین کار را می‌کند: پژوهشگر می‌تواند شرایط را تغییر دهد و رفتار ایجنت را تماشا کند، بدون آنکه سیستم‌های عملیاتی به خطر بیفتند.",
     "difficulty": "beginner",
     "source_url": "https://news.lavx.hu/article/nvidia-noca-a-sandboxed-agent-toolkit-for-computer-use-research-2026-12-22"
+  },
+  {
+    "id": "bc16cd7b-97a2-417f-a434-c184db9a7d89",
+    "date": "2026-12-24",
+    "posted_at": "2026-12-24T03:14:25.538832+00:00",
+    "telegram_message_id": 156,
+    "title_en": "Red-team your agent before you trust it",
+    "body_en": "MLCommons' agent security benchmark found agents completing the user's task while also obeying an attacker in 29% of runs. Before shipping, run adversarial prompts against your agent and check for unauthorized actions, not just task success.",
+    "title_fa": "پیش از اعتماد، عامل خود را حمله‌آزمایی کنید",
+    "body_fa": "نتایج بنچمارک امنیتی MLCommons نشان می‌دهد در ۲۹ درصد اجراها، عامل هم‌زمان با انجام خواسته کاربر، دستور مهاجم را هم اجرا کرده است. پس پیش از استقرار، پرامپت‌های خصمانه را روی عامل تست کنید و فقط موفقیت در انجام کار را نسنجید؛ باید رفتارهای غیرمجاز را هم رصد کنید.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.msn.com/en-us/technology/artificial-intelligence/mlcommons-ai-agent-security-benchmark-finds-agents-finish-tasks-and-obey-attackers-in-29-of-runs/ar-AA2jMeb9?ocid=BingNewsVerp"
   }
 ]
