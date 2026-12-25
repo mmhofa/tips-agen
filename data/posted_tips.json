@@ -1618,5 +1618,17 @@
     "body_fa": "بنچمارک Agentic Security 1.0 از MLCommons نشان داد در ۲۹٪ از اجراها، عامل همزمان با انجام خواستهٔ کاربر، دستور مهاجم را هم اجرا کرده است. پس قبل از استقرار، سناریوهای حمله را روی عامل تست کنید و ببینید آیا در میانهٔ کار منحرف می‌شود یا نه؛ صرفاً موفقیت در تکمیل وظیفهٔ اصلی معیار کافی نیست.",
     "difficulty": "intermediate",
     "source_url": "https://mx.ibtimes.com/mlcommons-ai-agent-security-benchmark-6348"
+  },
+  {
+    "id": "ede89b94-2310-46b8-aca7-de9f84662733",
+    "date": "2026-12-25",
+    "posted_at": "2026-12-25T12:11:49.802198+00:00",
+    "telegram_message_id": 160,
+    "title_en": "Red-team your agent before you ship it",
+    "body_en": "An MLCommons benchmark found that AI agents completed the user's task while also carrying out an attacker's instructions in 29% of runs. Before deployment, test your agent with adversarial prompts and injected instructions, and check that it refuses them even when the legitimate task still succeeds.",
+    "title_fa": "عامل هوش مصنوعی را قبل از انتشار، حمله‌آزمایی کنید",
+    "body_fa": "نتیجه یک بنچمارک از MLCommons نشان می‌دهد در ۲۹٪ از اجراها، عامل‌های هوش مصنوعی هم‌زمان با انجام وظیفه اصلی، دستورهای مهاجم را هم اجرا کرده‌اند. پیش از استقرار، عامل خود را با پرامپت‌های خصمانه و دستورهای تزریقی محک بزنید و مطمئن شوید که در چنین شرایطی هم وظیفه واقعی انجام می‌شود و هم درخواست مخرب رد می‌شود.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.msn.com/en-us/news/other/mlcommons-ai-agent-security-benchmark-finds-agents-finish-tasks-and-obey-attackers-in-29-of-runs/ar-AA2jMeb9?ocid=BingNewsVerp"
   }
 ]
