@@ -1630,5 +1630,17 @@
     "body_fa": "نتیجه یک بنچمارک از MLCommons نشان می‌دهد در ۲۹٪ از اجراها، عامل‌های هوش مصنوعی هم‌زمان با انجام وظیفه اصلی، دستورهای مهاجم را هم اجرا کرده‌اند. پیش از استقرار، عامل خود را با پرامپت‌های خصمانه و دستورهای تزریقی محک بزنید و مطمئن شوید که در چنین شرایطی هم وظیفه واقعی انجام می‌شود و هم درخواست مخرب رد می‌شود.",
     "difficulty": "intermediate",
     "source_url": "https://www.msn.com/en-us/news/other/mlcommons-ai-agent-security-benchmark-finds-agents-finish-tasks-and-obey-attackers-in-29-of-runs/ar-AA2jMeb9?ocid=BingNewsVerp"
+  },
+  {
+    "id": "6b12c02d-13ad-4dce-970b-8dad5a7b782a",
+    "date": "2026-12-25",
+    "posted_at": "2026-12-25T21:57:32.270961+00:00",
+    "telegram_message_id": 161,
+    "title_en": "Evaluate the whole harness, not just the model",
+    "body_en": "The model is only part of an AI system. The surrounding harness — tools, permissions, retrieval, logging and evaluation — shapes how it actually behaves. When an agent misbehaves, inspect and fix the harness before you go shopping for a different model.",
+    "title_fa": "کل هارنس را بسنجید، نه فقط مدل را",
+    "body_fa": "مدل تنها بخشی از یک سیستم هوش مصنوعی است؛ آنچه رفتار واقعی را می‌سازد، هارنس پیرامون آن است: ابزارها، سطح دسترسی، بازیابی اطلاعات، ثبت رویدادها و ارزیابی. وقتی ایجنت درست کار نمی‌کند، اول هارنس را بررسی و اصلاح کنید و بعد به فکر عوض کردن مدل بیفتید.",
+    "difficulty": "intermediate",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-harness-why-boards-c-115914103.html"
   }
 ]
