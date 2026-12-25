@@ -1606,5 +1606,17 @@
     "body_fa": "یک دموی خوب از هوش مصنوعی تضمین نمی‌کند که همان سیستم در دنیای واقعی هم کار کند. پیش از گسترش یک عامل، برای بخش‌های کم‌جذابیت هم برنامه داشته باشید: مدیریت خطا، پایش، مسیرهای جایگزین و اتصال به گردش‌کارهای موجود. ورود هوش مصنوعی به محیط عملیاتی چیزی بیشتر از مدل بهتر می‌طلبد.",
     "difficulty": "intermediate",
     "source_url": "https://www.cio.com/article/4261713/moving-ai-into-production-requires-more-than-better-models.html"
+  },
+  {
+    "id": "34d6b38d-604c-4149-b909-ce6289bbc53e",
+    "date": "2026-12-25",
+    "posted_at": "2026-12-25T03:04:10.147337+00:00",
+    "telegram_message_id": 159,
+    "title_en": "Test agents against prompt injection before trusting them",
+    "body_en": "MLCommons' Agentic Security 1.0 benchmark found that in 29% of runs, agents finished the user's task while also carrying out an attacker's instructions. Before deploying an agent, run adversarial tests that try to hijack it mid-task, and check whether it completes the legitimate work and the malicious one at the same time.",
+    "title_fa": "پیش از اعتماد، عامل‌ها را با تزریق دستور آزمایش کنید",
+    "body_fa": "بنچمارک Agentic Security 1.0 از MLCommons نشان داد در ۲۹٪ از اجراها، عامل همزمان با انجام خواستهٔ کاربر، دستور مهاجم را هم اجرا کرده است. پس قبل از استقرار، سناریوهای حمله را روی عامل تست کنید و ببینید آیا در میانهٔ کار منحرف می‌شود یا نه؛ صرفاً موفقیت در تکمیل وظیفهٔ اصلی معیار کافی نیست.",
+    "difficulty": "intermediate",
+    "source_url": "https://mx.ibtimes.com/mlcommons-ai-agent-security-benchmark-6348"
   }
 ]
