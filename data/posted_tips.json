@@ -1666,5 +1666,17 @@
     "body_fa": "در رویداد DES 2026، در ۳۱ جلسه از ۴۹ جلسه، کیفیت داده، تبار داده، حاکمیت داده یا اعتماد به داده به‌عنوان مسئلهٔ اصلی مطرح شد. دادهٔ تمیز و قابل‌ردیابی را پیش‌نیاز پروژه‌های عاملی بدانید: قبل از خودکارسازی تصمیم‌ها، مشخص کنید ورودی هر عامل از کجا می‌آید و مالک آن کیست.",
     "difficulty": "intermediate",
     "source_url": "https://analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026"
+  },
+  {
+    "id": "8e0392e8-f331-4b02-b528-1f1d8ac53e65",
+    "date": "2026-12-26",
+    "posted_at": "2026-12-26T20:52:23.634289+00:00",
+    "telegram_message_id": 164,
+    "title_en": "Isolate Agent Code Execution in a Sandbox",
+    "body_en": "Researchers used Sysbox vulnerabilities to gain root access to an AI agent cloud — a reminder that agents executing generated code need hard isolation. Run agent workloads in separate containers or VMs with least-privilege credentials, no host mounts, and no access to production secrets.",
+    "title_fa": "اجرای کد توسط ایجنت را در سندباکس جدا کنید",
+    "body_fa": "پژوهشگران با سوءاستفاده از آسیب‌پذیری‌های Sysbox به دسترسی root در یک ابر ایجنت هوش مصنوعی رسیدند؛ یادآوری اینکه ایجنتی که کد تولیدشده را اجرا می‌کند به جداسازی سخت‌گیرانه نیاز دارد. بارهای کاری ایجنت را در کانتینر یا ماشین مجازی جداگانه با دسترسی حداقلی اجرا کنید، اتصال به فایل‌سیستم میزبان را ببندید و دسترسی به کلیدها و رمزهای محیط عملیاتی را قطع کنید.",
+    "difficulty": "advanced",
+    "source_url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/"
   }
 ]
