@@ -1642,5 +1642,17 @@
     "body_fa": "مدل تنها بخشی از یک سیستم هوش مصنوعی است؛ آنچه رفتار واقعی را می‌سازد، هارنس پیرامون آن است: ابزارها، سطح دسترسی، بازیابی اطلاعات، ثبت رویدادها و ارزیابی. وقتی ایجنت درست کار نمی‌کند، اول هارنس را بررسی و اصلاح کنید و بعد به فکر عوض کردن مدل بیفتید.",
     "difficulty": "intermediate",
     "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-harness-why-boards-c-115914103.html"
+  },
+  {
+    "id": "f0699533-6c53-46f4-8c91-46480210890c",
+    "date": "2026-12-26",
+    "posted_at": "2026-12-26T02:58:51.293587+00:00",
+    "telegram_message_id": 162,
+    "title_en": "Inventory the agents you didn't approve",
+    "body_en": "Shadow AI now includes unapproved agents, personal accounts, MCP servers, and plugins running inside your environment. Use shadow-AI detection tooling to build an inventory of what is actually running, then decide per item whether to sanction, restrict, or remove it.",
+    "title_fa": "عامل‌هایی را که تأیید نکرده‌اید شناسایی کنید",
+    "body_fa": "«هوش مصنوعی سایه» دیگر فقط چند حساب شخصی نیست؛ عامل‌های تأییدنشده، سرورهای MCP و افزونه‌هایی که در محیط شما اجرا می‌شوند را هم شامل می‌شود. با ابزارهای تشخیص Shadow AI فهرستی از آنچه واقعاً در حال اجراست بسازید و برای هر مورد تصمیم بگیرید: رسمی‌سازی، محدودسازی یا حذف.",
+    "difficulty": "beginner",
+    "source_url": "https://hackread.com/best-shadow-ai-detection-tools/"
   }
 ]
