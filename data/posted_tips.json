@@ -1654,5 +1654,17 @@
     "body_fa": "«هوش مصنوعی سایه» دیگر فقط چند حساب شخصی نیست؛ عامل‌های تأییدنشده، سرورهای MCP و افزونه‌هایی که در محیط شما اجرا می‌شوند را هم شامل می‌شود. با ابزارهای تشخیص Shadow AI فهرستی از آنچه واقعاً در حال اجراست بسازید و برای هر مورد تصمیم بگیرید: رسمی‌سازی، محدودسازی یا حذف.",
     "difficulty": "beginner",
     "source_url": "https://hackread.com/best-shadow-ai-detection-tools/"
+  },
+  {
+    "id": "992b0d23-e12c-44d6-bd49-dbebe24c1005",
+    "date": "2026-12-26",
+    "posted_at": "2026-12-26T11:40:27.269885+00:00",
+    "telegram_message_id": 163,
+    "title_en": "Fix data quality before scaling agentic workflows",
+    "body_en": "At DES 2026, 31 of 49 sessions raised data quality, lineage, governance, or trust as a core issue. Treat clean, traceable data as a prerequisite for agent projects: map where each agent's inputs come from and who owns them before automating decisions on top.",
+    "title_fa": "پیش از گسترش جریان‌های کاری عاملی، کیفیت داده را درست کنید",
+    "body_fa": "در رویداد DES 2026، در ۳۱ جلسه از ۴۹ جلسه، کیفیت داده، تبار داده، حاکمیت داده یا اعتماد به داده به‌عنوان مسئلهٔ اصلی مطرح شد. دادهٔ تمیز و قابل‌ردیابی را پیش‌نیاز پروژه‌های عاملی بدانید: قبل از خودکارسازی تصمیم‌ها، مشخص کنید ورودی هر عامل از کجا می‌آید و مالک آن کیست.",
+    "difficulty": "intermediate",
+    "source_url": "https://analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026"
   }
 ]
