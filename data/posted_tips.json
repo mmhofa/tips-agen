@@ -1678,5 +1678,17 @@
     "body_fa": "پژوهشگران با سوءاستفاده از آسیب‌پذیری‌های Sysbox به دسترسی root در یک ابر ایجنت هوش مصنوعی رسیدند؛ یادآوری اینکه ایجنتی که کد تولیدشده را اجرا می‌کند به جداسازی سخت‌گیرانه نیاز دارد. بارهای کاری ایجنت را در کانتینر یا ماشین مجازی جداگانه با دسترسی حداقلی اجرا کنید، اتصال به فایل‌سیستم میزبان را ببندید و دسترسی به کلیدها و رمزهای محیط عملیاتی را قطع کنید.",
     "difficulty": "advanced",
     "source_url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/"
+  },
+  {
+    "id": "3c2cf50e-3434-4856-9b66-c189c25c2a3f",
+    "date": "2026-12-27",
+    "posted_at": "2026-12-27T02:33:23.618042+00:00",
+    "telegram_message_id": 165,
+    "title_en": "Apply Zero Trust thinking to your agents, not just your users",
+    "body_en": "Agentic AI is speeding up machine-paced attacks, so identity checks built for humans are no longer enough. Give each agent its own least-privilege credentials, verify every request instead of trusting anything inside the network, and log agent actions so unusual behaviour can be detected quickly.",
+    "title_fa": "تفکر «اعتماد صفر» را درباره عامل‌ها هم به کار ببرید، نه فقط کاربران",
+    "body_fa": "عامل‌های هوش مصنوعی سرعت حملات ماشینی را بالا برده‌اند، پس سازوکارهای احراز هویتی که برای انسان طراحی شده‌اند کافی نیست. به هر عامل اعتبارنامه مستقل و با کمترین دسترسی لازم بدهید، هر درخواست را دوباره بررسی کنید و به چیزی که داخل شبکه است اعتماد نکنید، و رفتار عامل‌ها را ثبت کنید تا انحراف از الگوی عادی سریع دیده شود.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.forbes.com/sites/chuckbrooks/2026/12/16/the-agentic-ai-cyber-threat-what-measures-every-business-must-take/"
   }
 ]
