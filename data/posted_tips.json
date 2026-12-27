@@ -1702,5 +1702,17 @@
     "body_fa": "تجربه استقرار ایجنت‌ها در حوزه سلامت نشان می‌دهد موفقیت یا شکست این پروژه‌ها بیشتر به این بستگی دارد که فرایند کاری زیرین برای پشتیبانی از ایجنت طراحی شده باشد یا نه. پیش از گسترش مقیاس، فرایند را همراه تیم‌های عملیات ترسیم کنید، نقاط تحویل کار و حالت‌های استثنا را اصلاح کنید و نقش محوری را در هماهنگی به تیم فناوری اطلاعات بدهید.",
     "difficulty": "intermediate",
     "source_url": "https://hitconsultant.net/2026/08/24/four-lessons-from-ehr-transformations-for-healthcare-agentic-ai-brg/"
+  },
+  {
+    "id": "83db5147-4616-444d-9975-033619a95065",
+    "date": "2026-12-27",
+    "posted_at": "2026-12-27T21:27:01.928038+00:00",
+    "telegram_message_id": 167,
+    "title_en": "Design the point where the agent stops and calls a human",
+    "body_en": "Agentic workflows need human judgment built in before automated actions go too far. Define explicit escalation triggers — high-value transactions, ambiguous inputs, irreversible actions — and route them to a person instead of letting the agent decide alone.",
+    "title_fa": "نقطهٔ توقف ایجنت و ارجاع به انسان را از قبل طراحی کنید",
+    "body_fa": "در گردش‌کارهای ایجنتی باید قضاوت انسانی را پیش از آنکه اقدام خودکار از کنترل خارج شود در سیستم تعبیه کرد. آستانه‌های صریح برای ارجاع تعریف کنید — تراکنش‌های پرارزش، ورودی‌های مبهم، اقدام‌های بازگشت‌ناپذیر — و آن‌ها را به یک انسان بسپارید، نه به تصمیم تنهای ایجنت.",
+    "difficulty": "beginner",
+    "source_url": "https://tech.yahoo.com/ai/articles/machine-stop-call-human-113000983.html"
   }
 ]
