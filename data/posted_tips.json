@@ -1690,5 +1690,17 @@
     "body_fa": "عامل‌های هوش مصنوعی سرعت حملات ماشینی را بالا برده‌اند، پس سازوکارهای احراز هویتی که برای انسان طراحی شده‌اند کافی نیست. به هر عامل اعتبارنامه مستقل و با کمترین دسترسی لازم بدهید، هر درخواست را دوباره بررسی کنید و به چیزی که داخل شبکه است اعتماد نکنید، و رفتار عامل‌ها را ثبت کنید تا انحراف از الگوی عادی سریع دیده شود.",
     "difficulty": "intermediate",
     "source_url": "https://www.forbes.com/sites/chuckbrooks/2026/12/16/the-agentic-ai-cyber-threat-what-measures-every-business-must-take/"
+  },
+  {
+    "id": "177fdf15-f421-4fdf-8f8e-db8ad583edab",
+    "date": "2026-12-27",
+    "posted_at": "2026-12-27T11:46:56.524798+00:00",
+    "telegram_message_id": 166,
+    "title_en": "Redesign the Workflow Before You Deploy the Agent",
+    "body_en": "Lessons from healthcare rollouts show that agentic AI succeeds or fails on whether the underlying workflow is designed to support it. Before scaling, map the process with operations teams, fix handoffs and exceptions, and give IT a central role in coordination.",
+    "title_fa": "قبل از استقرار ایجنت، فرایند کاری را بازطراحی کنید",
+    "body_fa": "تجربه استقرار ایجنت‌ها در حوزه سلامت نشان می‌دهد موفقیت یا شکست این پروژه‌ها بیشتر به این بستگی دارد که فرایند کاری زیرین برای پشتیبانی از ایجنت طراحی شده باشد یا نه. پیش از گسترش مقیاس، فرایند را همراه تیم‌های عملیات ترسیم کنید، نقاط تحویل کار و حالت‌های استثنا را اصلاح کنید و نقش محوری را در هماهنگی به تیم فناوری اطلاعات بدهید.",
+    "difficulty": "intermediate",
+    "source_url": "https://hitconsultant.net/2026/08/24/four-lessons-from-ehr-transformations-for-healthcare-agentic-ai-brg/"
   }
 ]
