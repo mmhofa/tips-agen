@@ -1714,5 +1714,17 @@
     "body_fa": "در گردش‌کارهای ایجنتی باید قضاوت انسانی را پیش از آنکه اقدام خودکار از کنترل خارج شود در سیستم تعبیه کرد. آستانه‌های صریح برای ارجاع تعریف کنید — تراکنش‌های پرارزش، ورودی‌های مبهم، اقدام‌های بازگشت‌ناپذیر — و آن‌ها را به یک انسان بسپارید، نه به تصمیم تنهای ایجنت.",
     "difficulty": "beginner",
     "source_url": "https://tech.yahoo.com/ai/articles/machine-stop-call-human-113000983.html"
+  },
+  {
+    "id": "e9620e01-5311-4dc4-ab75-f2a77c64fe9b",
+    "date": "2026-12-28",
+    "posted_at": "2026-12-28T02:51:31.382363+00:00",
+    "telegram_message_id": 168,
+    "title_en": "Design a Middle Path for Agent Oversight",
+    "body_en": "Don't choose between approving every agent action and letting agents run free. Define which actions are low-risk enough to run automatically and which need a human sign-off, then log every action so approvals stay meaningful rather than reflexive.",
+    "title_fa": "برای نظارت بر ایجنت‌ها راه‌حل میانه انتخاب کنید",
+    "body_fa": "تصمیم‌گیری بین «تأیید تک‌تک کارهای ایجنت» و «آزادی کامل» هر دو اشتباه است. مشخص کنید کدام اقدامات کم‌خطرند و می‌توانند خودکار اجرا شوند و کدام‌ها به تأیید انسان نیاز دارند؛ سپس همه اقدامات را ثبت کنید تا تأییدها به یک تشریفات بی‌فایده تبدیل نشوند.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/23/ai-agents-oversight-lessons-from-2026-and-what-comes-next/"
   }
 ]
