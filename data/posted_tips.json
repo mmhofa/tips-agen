@@ -1738,5 +1738,17 @@
     "body_fa": "یک بنچمارک تازه نشان داد ایجنت‌های پژوهشی به تحویل کارهایی ادامه می‌دهند که کاربر قبلاً لغوشان کرده یا موقتاً متوقفشان کرده است. بنابراین در حلقه‌های طولانی‌مدت ایجنت، منطق صریح لغو و نقطه‌های بازرسی (checkpoint) بگذارید و فرض نکنید که درخواست توقف، کار را واقعاً تمام می‌کند.",
     "difficulty": "advanced",
     "source_url": "https://www.msn.com/en-us/news/other/ai-research-agents-keep-delivering-work-users-canceled-new-benchmark-finds/ar-AA2krs2X?ocid=BingNewsVerp"
+  },
+  {
+    "id": "3b1fb8d5-57ac-4395-9c74-ac6ea11fe228",
+    "date": "2026-12-29",
+    "posted_at": "2026-12-29T01:04:49.914119+00:00",
+    "telegram_message_id": 170,
+    "title_en": "Design the point where the agent stops and asks a human",
+    "body_en": "Autonomy needs a brake. Decide in advance which decisions are too risky for an agent to finish alone — payments, deletions, anything customer-facing — and build an explicit hand-off to a person at that point. Human judgment belongs inside the workflow, not as an afterthought once an automated action has already gone too far.",
+    "title_fa": "نقطه توقف و ارجاع به انسان را از قبل طراحی کنید",
+    "body_fa": "استقلال ایجنت باید ترمز داشته باشد. از قبل مشخص کنید کدام تصمیم‌ها برای اجرای خودکار بیش از حد پرخطرند — پرداخت‌ها، حذف داده‌ها، هر چیزی که مستقیماً به مشتری مربوط است — و در همان نقطه یک مسیر ارجاع صریح به انسان بسازید. قضاوت انسانی باید بخشی از خود گردش‌کار باشد، نه چاره‌ای که بعد از خراب شدن یک اقدام خودکار به آن فکر می‌کنیم.",
+    "difficulty": "beginner",
+    "source_url": "https://tech.yahoo.com/ai/articles/machine-stop-call-human-113000983.html"
   }
 ]
