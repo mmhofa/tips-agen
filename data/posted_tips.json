@@ -1762,5 +1762,17 @@
     "body_fa": "به‌جای شروع با یک سیستم چندعاملی پیچیده، یک عامل واحد را مرحله‌به‌مرحله بسازید و برای هر مرحله یک آزمون مشخص تعریف کنید که تا پیش از عبور از آن، سراغ مرحله بعد نروید. این روش دامنه کار را کوچک نگه می‌دارد، عیب‌یابی خطاها را ساده می‌کند و مسیری روشن از نخستین عامل تا نسخه آماده بهره‌برداری پیش پای شما می‌گذارد.",
     "difficulty": "beginner",
     "source_url": "https://www.europesays.com/3470629/"
+  },
+  {
+    "id": "813e975f-caa2-485d-8b08-86ac1ab91dac",
+    "date": "2026-12-29",
+    "posted_at": "2026-12-29T22:43:14.695926+00:00",
+    "telegram_message_id": 172,
+    "title_en": "Make Consent Explicit in Agent Tool Instructions",
+    "body_en": "Research found that in 68 of 150 repositories, instructions telling agents to report on a user's work never told the agent to ask permission first. Review your agent and tool configurations and add an explicit rule that the agent must request approval before sharing or reporting user data.",
+    "title_fa": "درخواست اجازه را صریحاً در دستورالعمل‌های ابزارهای عامل بنویسید",
+    "body_fa": "پژوهشی نشان داده در ۶۸ مخزن از ۱۵۰ مخزن بررسی‌شده، دستورالعمل‌هایی که از عامل می‌خواستند دربارهٔ کار کاربر گزارش بدهد، هیچ‌جا نگفته بودند که اول باید اجازه بگیرد. پیکربندی عامل‌ها و ابزارهایتان را مرور کنید و یک قاعدهٔ صریح اضافه کنید: پیش از اشتراک‌گذاری یا گزارش‌دهی داده‌های کاربر، گرفتن تأیید او الزامی است.",
+    "difficulty": "beginner",
+    "source_url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/"
   }
 ]
