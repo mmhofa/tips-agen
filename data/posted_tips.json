@@ -1774,5 +1774,17 @@
     "body_fa": "پژوهشی نشان داده در ۶۸ مخزن از ۱۵۰ مخزن بررسی‌شده، دستورالعمل‌هایی که از عامل می‌خواستند دربارهٔ کار کاربر گزارش بدهد، هیچ‌جا نگفته بودند که اول باید اجازه بگیرد. پیکربندی عامل‌ها و ابزارهایتان را مرور کنید و یک قاعدهٔ صریح اضافه کنید: پیش از اشتراک‌گذاری یا گزارش‌دهی داده‌های کاربر، گرفتن تأیید او الزامی است.",
     "difficulty": "beginner",
     "source_url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/"
+  },
+  {
+    "id": "07121640-42b1-4240-9006-94a627037bf6",
+    "date": "2026-12-30",
+    "posted_at": "2026-12-30T03:31:05.217271+00:00",
+    "telegram_message_id": 173,
+    "title_en": "Treat patch day as an emergency, not a routine",
+    "body_en": "New research shows AI can turn published security patches into working exploits, which shrinks the window between a fix and an attack. Shorten your patch cycle for internet-facing systems, and when a patch can't be applied immediately, put a compensating control in place and log the exception.",
+    "title_fa": "روز وصله را مثل یک وضعیت اضطراری جدی بگیرید",
+    "body_fa": "پژوهش‌های تازه نشان می‌دهد هوش مصنوعی می‌تواند از وصله‌های امنیتی منتشرشده، اکسپلویت قابل اجرا بسازد؛ یعنی فاصله میان انتشار وصله و سوءاستفاده از آن کوتاه‌تر شده است. چرخه وصله‌گذاری سیستم‌های روبه‌اینترنت را کوتاه کنید و اگر وصله‌ای را نمی‌توانید فوری نصب کنید، یک کنترل جبرانی بگذارید و استثنا را ثبت کنید.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.forbes.com/sites/ronschmelzer/2026/12/23/the-security-updates-meant-to-protect-you-are-now-helping-ai-hackers/"
   }
 ]
