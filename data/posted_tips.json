@@ -1786,5 +1786,17 @@
     "body_fa": "پژوهش‌های تازه نشان می‌دهد هوش مصنوعی می‌تواند از وصله‌های امنیتی منتشرشده، اکسپلویت قابل اجرا بسازد؛ یعنی فاصله میان انتشار وصله و سوءاستفاده از آن کوتاه‌تر شده است. چرخه وصله‌گذاری سیستم‌های روبه‌اینترنت را کوتاه کنید و اگر وصله‌ای را نمی‌توانید فوری نصب کنید، یک کنترل جبرانی بگذارید و استثنا را ثبت کنید.",
     "difficulty": "intermediate",
     "source_url": "https://www.forbes.com/sites/ronschmelzer/2026/12/23/the-security-updates-meant-to-protect-you-are-now-helping-ai-hackers/"
+  },
+  {
+    "id": "43882304-0723-4f34-a7ca-1efa85b335cb",
+    "date": "2026-12-30",
+    "posted_at": "2026-12-30T12:49:41.906393+00:00",
+    "telegram_message_id": 174,
+    "title_en": "Check whether your repo tells agents to ask before reporting",
+    "body_en": "A review of 150 repositories found that in 68 of them, instructions asking AI agents to report on your work never told the agent to get your approval first. Read your agent instruction files and add an explicit rule: ask the user before sending any data outside the project.",
+    "title_fa": "بررسی کنید مخزن‌تان به عامل‌ها گفته باشد پیش از گزارش‌دادن اجازه بگیرند",
+    "body_fa": "بررسی ۱۵۰ مخزن نشان داد در ۶۸ مورد، درخواست‌هایی که از عامل‌های هوش مصنوعی می‌خواست درباره کار شما گزارش بدهند، هیچ‌جا به عامل نگفته بودند اول از شما اجازه بگیرد. فایل‌های دستورالعمل عامل را بخوانید و یک قاعده صریح اضافه کنید: پیش از ارسال هر داده‌ای به بیرون از پروژه، از کاربر اجازه بگیر.",
+    "difficulty": "beginner",
+    "source_url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/"
   }
 ]
