@@ -1798,5 +1798,17 @@
     "body_fa": "بررسی ۱۵۰ مخزن نشان داد در ۶۸ مورد، درخواست‌هایی که از عامل‌های هوش مصنوعی می‌خواست درباره کار شما گزارش بدهند، هیچ‌جا به عامل نگفته بودند اول از شما اجازه بگیرد. فایل‌های دستورالعمل عامل را بخوانید و یک قاعده صریح اضافه کنید: پیش از ارسال هر داده‌ای به بیرون از پروژه، از کاربر اجازه بگیر.",
     "difficulty": "beginner",
     "source_url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/"
+  },
+  {
+    "id": "8ee2b7d8-fe86-45d0-812f-974e6b3aa8ee",
+    "date": "2026-12-30",
+    "posted_at": "2026-12-30T22:46:35.511500+00:00",
+    "telegram_message_id": 175,
+    "title_en": "Design explicit stop points where a human takes over",
+    "body_en": "Agentic workflows need human judgment built in before an automated action goes too far. Decide in advance which steps are irreversible or high-impact, and make the agent pause and hand off to a person at those points instead of acting on its own.",
+    "title_fa": "نقاط توقف صریح برای ورود انسان طراحی کنید",
+    "body_fa": "در هر گردش‌کار عاملی، باید جایگاه قضاوت انسانی را از قبل مشخص کنید تا یک اقدام خودکار از حد مجاز فراتر نرود. پیش از اجرا تعیین کنید کدام مراحل بازگشت‌ناپذیر یا پرپیامد هستند و عامل را وادار کنید در همان نقاط متوقف شود و کار را به یک انسان بسپارد، نه اینکه خودش تصمیم بگیرد.",
+    "difficulty": "beginner",
+    "source_url": "https://tech.yahoo.com/ai/articles/machine-stop-call-human-113000983.html"
   }
 ]
