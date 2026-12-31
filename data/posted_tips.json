@@ -1810,5 +1810,17 @@
     "body_fa": "در هر گردش‌کار عاملی، باید جایگاه قضاوت انسانی را از قبل مشخص کنید تا یک اقدام خودکار از حد مجاز فراتر نرود. پیش از اجرا تعیین کنید کدام مراحل بازگشت‌ناپذیر یا پرپیامد هستند و عامل را وادار کنید در همان نقاط متوقف شود و کار را به یک انسان بسپارد، نه اینکه خودش تصمیم بگیرد.",
     "difficulty": "beginner",
     "source_url": "https://tech.yahoo.com/ai/articles/machine-stop-call-human-113000983.html"
+  },
+  {
+    "id": "2d820ab3-a293-455a-adc7-7d2bdfd1ac3a",
+    "date": "2026-12-31",
+    "posted_at": "2026-12-31T03:42:23.046061+00:00",
+    "telegram_message_id": 176,
+    "title_en": "Treat AI chats as records that can be used in court",
+    "body_en": "A commercial court has already relied on a CEO's Copilot conversations to establish when he reached a key conclusion. Assume your assistant chats may be read aloud in a dispute: set a clear policy on what may be pasted into them, how long logs are kept, and who can access them.",
+    "title_fa": "گفت‌وگوهای شما با دستیار هوش مصنوعی می‌تواند مدرک دادگاه شود",
+    "body_fa": "یک دادگاه تجاری پیش‌تر به گفت‌وگوهای مدیرعامل با Copilot استناد کرده تا مشخص کند او چه زمانی به یک نتیجهٔ کلیدی رسیده است. پس فرض کنید گفت‌وگوهایتان با دستیار هوش مصنوعی ممکن است روزی در یک اختلاف حقوقی خوانده شود: سیاست روشنی تعیین کنید که چه اطلاعاتی را می‌توان در آن نوشت، لاگ‌ها چقدر نگه داشته می‌شوند و چه کسی به آن‌ها دسترسی دارد.",
+    "difficulty": "beginner",
+    "source_url": "https://www.jdsupra.com/legalnews/ai-conversations-as-evidence-lessons-2423302/"
   }
 ]
