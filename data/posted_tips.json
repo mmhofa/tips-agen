@@ -1822,5 +1822,17 @@
     "body_fa": "یک دادگاه تجاری پیش‌تر به گفت‌وگوهای مدیرعامل با Copilot استناد کرده تا مشخص کند او چه زمانی به یک نتیجهٔ کلیدی رسیده است. پس فرض کنید گفت‌وگوهایتان با دستیار هوش مصنوعی ممکن است روزی در یک اختلاف حقوقی خوانده شود: سیاست روشنی تعیین کنید که چه اطلاعاتی را می‌توان در آن نوشت، لاگ‌ها چقدر نگه داشته می‌شوند و چه کسی به آن‌ها دسترسی دارد.",
     "difficulty": "beginner",
     "source_url": "https://www.jdsupra.com/legalnews/ai-conversations-as-evidence-lessons-2423302/"
+  },
+  {
+    "id": "40d02cc6-3249-4dd2-8279-ac9e5dfda3df",
+    "date": "2026-12-31",
+    "posted_at": "2026-12-31T13:04:53.788544+00:00",
+    "telegram_message_id": 177,
+    "title_en": "A good demo is not a production system",
+    "body_en": "Getting AI into production requires more than better models: build for reliability, accountability, and constant change, because a great demo does not guarantee a system that works in the real world.",
+    "title_fa": "دموی خوب با سیستم عملیاتی فرق دارد",
+    "body_fa": "برای رساندن هوش مصنوعی به محیط واقعی، بهتر شدن مدل کافی نیست؛ باید قابلیت اطمینان، پاسخ‌گویی و سازگاری با تغییرات مداوم را از همان ابتدا در طراحی لحاظ کنید. یک دموی چشمگیر تضمین نمی‌کند که سیستم در دنیای واقعی هم درست و پایدار کار کند.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.cio.com/article/4261713/moving-ai-into-production-requires-more-than-better-models.html"
   }
 ]
