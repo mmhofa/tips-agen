@@ -1834,5 +1834,17 @@
     "body_fa": "برای رساندن هوش مصنوعی به محیط واقعی، بهتر شدن مدل کافی نیست؛ باید قابلیت اطمینان، پاسخ‌گویی و سازگاری با تغییرات مداوم را از همان ابتدا در طراحی لحاظ کنید. یک دموی چشمگیر تضمین نمی‌کند که سیستم در دنیای واقعی هم درست و پایدار کار کند.",
     "difficulty": "intermediate",
     "source_url": "https://www.cio.com/article/4261713/moving-ai-into-production-requires-more-than-better-models.html"
+  },
+  {
+    "id": "9ed681fb-fb51-42f5-bbef-013e301e17dc",
+    "date": "2026-12-31",
+    "posted_at": "2026-12-31T22:39:42.340560+00:00",
+    "telegram_message_id": 178,
+    "title_en": "Give your agent less memory, but more deliberately",
+    "body_en": "The instinct is to give agents ever-larger memory stores. The stronger teams design memory on purpose: deciding what is worth persisting, what should be discarded, and how context is retrieved, instead of accumulating everything.",
+    "title_fa": "به ایجنت حافظهٔ کمتر، اما هدفمندتر بدهید",
+    "body_fa": "غرایز اولیه می‌گوید هرچه حافظهٔ ایجنت بزرگ‌تر، بهتر. اما تیم‌های قوی‌تر حافظه را آگاهانه طراحی می‌کنند: مشخص می‌کنند چه چیزی ارزش نگه‌داشتن دارد، چه چیزی باید دور ریخته شود و بافتار مورد نیاز چگونه بازیابی شود؛ به‌جای اینکه صرفاً همه‌چیز را انبار کنند.",
+    "difficulty": "advanced",
+    "source_url": "https://venturebeat.com/agentic-infrastructure-stack-summit-oct-28-2026"
   }
 ]
