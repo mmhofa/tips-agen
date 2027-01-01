@@ -1846,5 +1846,17 @@
     "body_fa": "غرایز اولیه می‌گوید هرچه حافظهٔ ایجنت بزرگ‌تر، بهتر. اما تیم‌های قوی‌تر حافظه را آگاهانه طراحی می‌کنند: مشخص می‌کنند چه چیزی ارزش نگه‌داشتن دارد، چه چیزی باید دور ریخته شود و بافتار مورد نیاز چگونه بازیابی شود؛ به‌جای اینکه صرفاً همه‌چیز را انبار کنند.",
     "difficulty": "advanced",
     "source_url": "https://venturebeat.com/agentic-infrastructure-stack-summit-oct-28-2026"
+  },
+  {
+    "id": "b9a264c4-fd16-4f6c-8587-0e7437d54c64",
+    "date": "2027-01-01",
+    "posted_at": "2027-01-01T03:48:20.718143+00:00",
+    "telegram_message_id": 179,
+    "title_en": "Scope agent permissions to the minimum",
+    "body_en": "Before connecting an agent to real systems, give it only the permissions the task actually needs. Security agencies warn that over-permissioned AI agents let a single breach cascade across systems, so review and trim each agent's access regularly.",
+    "title_fa": "دسترسی ایجنت را به کمترین حد لازم محدود کنید",
+    "body_fa": "پیش از وصل‌کردن یک ایجنت به سیستم‌های واقعی، فقط همان مجوزهایی را به آن بدهید که برای انجام کار لازم است. هشدار نهادهای امنیتی این است که ایجنت‌های دارای مجوزهای بیش از حد، باعث می‌شوند یک نفوذ کوچک به‌صورت زنجیره‌ای به سیستم‌های دیگر سرایت کند؛ پس دسترسی هر ایجنت را دوره‌ای بازبینی و هرس کنید.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.msn.com/en-us/news/other/ai-hacking-forecast-south-korea-spy-agency-warns-over-permissioned-ai-agents-let-one-breach-cascade/ar-AA2kBMBQ?ocid=BingNewsVerp"
   }
 ]
