@@ -1858,5 +1858,17 @@
     "body_fa": "پیش از وصل‌کردن یک ایجنت به سیستم‌های واقعی، فقط همان مجوزهایی را به آن بدهید که برای انجام کار لازم است. هشدار نهادهای امنیتی این است که ایجنت‌های دارای مجوزهای بیش از حد، باعث می‌شوند یک نفوذ کوچک به‌صورت زنجیره‌ای به سیستم‌های دیگر سرایت کند؛ پس دسترسی هر ایجنت را دوره‌ای بازبینی و هرس کنید.",
     "difficulty": "intermediate",
     "source_url": "https://www.msn.com/en-us/news/other/ai-hacking-forecast-south-korea-spy-agency-warns-over-permissioned-ai-agents-let-one-breach-cascade/ar-AA2kBMBQ?ocid=BingNewsVerp"
+  },
+  {
+    "id": "331faefc-f273-402b-873e-c458258001df",
+    "date": "2027-01-01",
+    "posted_at": "2027-01-01T13:38:48.376213+00:00",
+    "telegram_message_id": 180,
+    "title_en": "Design long-running agents to survive failures",
+    "body_en": "Once agents move into production, model quality alone doesn't decide success. Long-running workflows need to survive crashes, retries and restarts, so build in durable execution and checkpointing rather than assuming a single uninterrupted run.",
+    "title_fa": "ایجنت‌های طولانی‌مدت را در برابر خطا مقاوم بسازید",
+    "body_fa": "وقتی ایجنت به تولید می‌رسد، کیفیت مدل به‌تنهایی تعیین‌کننده موفقیت نیست. جریان‌های کاری طولانی باید از قطعی، تلاش مجدد و راه‌اندازی دوباره جان سالم به در ببرند؛ پس به‌جای فرض یک اجرای بی‌وقفه، اجرای پایدار و ذخیره نقاط بازیابی را در طراحی لحاظ کنید.",
+    "difficulty": "advanced",
+    "source_url": "https://venturebeat.com/orchestration/ai-agents-are-entering-their-rebuild-era-as-enterprises-confront-the-reliability-problem"
   }
 ]
