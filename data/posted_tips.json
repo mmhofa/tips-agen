@@ -1870,5 +1870,17 @@
     "body_fa": "وقتی ایجنت به تولید می‌رسد، کیفیت مدل به‌تنهایی تعیین‌کننده موفقیت نیست. جریان‌های کاری طولانی باید از قطعی، تلاش مجدد و راه‌اندازی دوباره جان سالم به در ببرند؛ پس به‌جای فرض یک اجرای بی‌وقفه، اجرای پایدار و ذخیره نقاط بازیابی را در طراحی لحاظ کنید.",
     "difficulty": "advanced",
     "source_url": "https://venturebeat.com/orchestration/ai-agents-are-entering-their-rebuild-era-as-enterprises-confront-the-reliability-problem"
+  },
+  {
+    "id": "ad519274-5cf8-48d6-9742-1a470517526a",
+    "date": "2027-01-01",
+    "posted_at": "2027-01-01T22:45:01.414952+00:00",
+    "telegram_message_id": 181,
+    "title_en": "Run agent-written code through the same quality gates",
+    "body_en": "Agents can now work across the whole software development lifecycle, but that doesn't mean skipping process. Keep code review, security checks, and delivery governance in place for agent output just as you would for a human developer's work.",
+    "title_fa": "کد تولیدشده توسط عامل هم باید از همان دروازه‌های کیفیت بگذرد",
+    "body_fa": "عامل‌ها امروز می‌توانند در تمام چرخه توسعه نرم‌افزار وارد شوند، اما این به معنای دور زدن فرایندها نیست. همان‌طور که کد یک توسعه‌دهنده انسانی بازبینی و آزمون امنیتی می‌شود، خروجی عامل‌ها هم باید از بازبینی کد، بررسی‌های امنیتی و حاکمیت تحویل عبور کند تا کنترل کیفیت از دست نرود.",
+    "difficulty": "intermediate",
+    "source_url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/"
   }
 ]
