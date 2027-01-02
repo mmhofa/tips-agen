@@ -1882,5 +1882,17 @@
     "body_fa": "عامل‌ها امروز می‌توانند در تمام چرخه توسعه نرم‌افزار وارد شوند، اما این به معنای دور زدن فرایندها نیست. همان‌طور که کد یک توسعه‌دهنده انسانی بازبینی و آزمون امنیتی می‌شود، خروجی عامل‌ها هم باید از بازبینی کد، بررسی‌های امنیتی و حاکمیت تحویل عبور کند تا کنترل کیفیت از دست نرود.",
     "difficulty": "intermediate",
     "source_url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/"
+  },
+  {
+    "id": "b05f1a7d-d0ad-4c8f-8b01-411387b35bb7",
+    "date": "2027-01-02",
+    "posted_at": "2027-01-02T03:28:30.788927+00:00",
+    "telegram_message_id": 182,
+    "title_en": "Govern AI agents the way you govern insider threats",
+    "body_en": "Microsoft argues that agentic AI should be governed as if agents were insider threats, with legal limits, frontier-model oversight, and stronger controls before capabilities outpace human supervision. In practice: log every agent action, require human approval for sensitive steps, and define who is accountable when an agent acts.",
+    "title_fa": "با ایجنت‌ها مثل تهدید داخلی رفتار کنید",
+    "body_fa": "مایکروسافت معتقد است باید با ایجنت‌های هوش مصنوعی همان‌طور رفتار کرد که با تهدیدهای داخلی سازمان رفتار می‌کنیم: چارچوب قانونی، نظارت بر مدل‌های پیشرو و کنترل‌های محکم‌تر، پیش از آنکه توانمندی ایجنت‌ها از نظارت و درک انسان جلو بزند. در عمل یعنی ثبت همه اقدامات ایجنت، گرفتن تأیید انسانی برای مراحل حساس و مشخص‌کردن مسئول پاسخگویی.",
+    "difficulty": "advanced",
+    "source_url": "https://www.computerworld.com/article/4258302/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats.html"
   }
 ]
